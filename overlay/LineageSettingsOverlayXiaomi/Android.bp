@@ -4,6 +4,6 @@
 //
 
 runtime_resource_overlay {
-    name: "SettingsOverlayPeridot",
-    vendor: true,
+    name: "LineageSettingsOverlayXiaomi",
+    system_ext_specific: true,
 }

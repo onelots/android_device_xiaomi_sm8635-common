@@ -4,6 +4,6 @@
 //
 
 runtime_resource_overlay {
-    name: "NfcOverlayPeridot",
-    vendor: true,
+    name: "ApertureOverlayXiaomi",
+    product_specific: true,
 }

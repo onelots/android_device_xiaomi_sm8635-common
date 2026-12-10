@@ -293,20 +293,20 @@ PRODUCT_COPY_FILES += \
 
 # Overlays
 PRODUCT_PACKAGES += \
-    ApertureOverlayPeridot \
-    CarrierConfigOverlayPeridot \
-    FrameworkOverlayPeridot \
-    LineageSettingsOverlayPeridot \
-    NfcOverlayPeridot \
-    SecureElementOverlayPeridot \
-    SettingsOverlayPeridot \
-    SettingsProviderOverlayPeridotPOCO \
-    SettingsProviderOverlayPeridotRedmi \
-    SystemUIOverlayPeridot \
-    TelephonyOverlayPeridot \
-    WifiOverlayPeridot \
-    WifiOverlayPeridotPOCO \
-    WifiOverlayPeridotRedmi
+    ApertureOverlayXiaomi \
+    CarrierConfigOverlayXiaomi \
+    FrameworkOverlayXiaomi \
+    LineageSettingsOverlayXiaomi \
+    NfcOverlayXiaomi \
+    SecureElementOverlayXiaomi \
+    SettingsOverlayXiaomi \
+    SettingsProviderOverlayXiaomiPOCO \
+    SettingsProviderOverlayXiaomiRedmi \
+    SystemUIOverlayXiaomi \
+    TelephonyOverlayXiaomi \
+    WifiOverlayXiaomi \
+    WifiOverlayXiaomiPOCO \
+    WifiOverlayXiaomiRedmi
 
 PRODUCT_PACKAGES += \
     NcmTetheringOverlay
@@ -480,4 +480,4 @@ PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.wifi.aware.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.wifi.aware.xml
 
 # Vendor
-$(call inherit-product, vendor/xiaomi/peridot/peridot-vendor.mk)
+$(call inherit-product, vendor/xiaomi/sm8635-common/sm8635-common-vendor.mk)

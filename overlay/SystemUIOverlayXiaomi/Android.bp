@@ -4,6 +4,6 @@
 //
 
 runtime_resource_overlay {
-    name: "ApertureOverlayPeridot",
-    product_specific: true,
+    name: "SystemUIOverlayXiaomi",
+    vendor: true,
 }

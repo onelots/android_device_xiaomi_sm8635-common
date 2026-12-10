@@ -4,6 +4,6 @@
 //
 
 runtime_resource_overlay {
-    name: "TelephonyOverlayPeridot",
-    product_specific: true,
+    name: "SecureElementOverlayXiaomi",
+    vendor: true,
 }

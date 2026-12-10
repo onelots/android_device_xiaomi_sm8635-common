@@ -4,6 +4,6 @@
 //
 
 runtime_resource_overlay {
-    name: "LineageSettingsOverlayPeridot",
-    system_ext_specific: true,
+    name: "TelephonyOverlayXiaomi",
+    product_specific: true,
 }

@@ -4,19 +4,19 @@
 //
 
 runtime_resource_overlay {
-    name: "WifiOverlayPeridot",
+    name: "WifiOverlayXiaomi",
     vendor: true,
 }
 
 runtime_resource_overlay {
-    name: "WifiOverlayPeridotPOCO",
+    name: "WifiOverlayXiaomiPOCO",
     manifest: "AndroidManifest-POCO.xml",
     resource_dirs: ["res-POCO"],
     vendor: true,
 }
 
 runtime_resource_overlay {
-    name: "WifiOverlayPeridotRedmi",
+    name: "WifiOverlayXiaomiRedmi",
     manifest: "AndroidManifest-Redmi.xml",
     resource_dirs: ["res-Redmi"],
     vendor: true,

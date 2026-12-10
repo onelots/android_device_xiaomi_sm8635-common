@@ -4,14 +4,14 @@
 //
 
 runtime_resource_overlay {
-    name: "SettingsProviderOverlayPeridotPOCO",
+    name: "SettingsProviderOverlayXiaomiPOCO",
     manifest: "AndroidManifest-POCO.xml",
     resource_dirs: ["res-POCO"],
     vendor: true,
 }
 
 runtime_resource_overlay {
-    name: "SettingsProviderOverlayPeridotRedmi",
+    name: "SettingsProviderOverlayXiaomiRedmi",
     manifest: "AndroidManifest-Redmi.xml",
     resource_dirs: ["res-Redmi"],
     vendor: true,
