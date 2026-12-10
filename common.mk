@@ -293,20 +293,13 @@ PRODUCT_COPY_FILES += \
 
 # Overlays
 PRODUCT_PACKAGES += \
-    ApertureOverlayXiaomi \
     CarrierConfigOverlayXiaomi \
     FrameworkOverlayXiaomi \
     LineageSettingsOverlayXiaomi \
-    NfcOverlayXiaomi \
     SecureElementOverlayXiaomi \
     SettingsOverlayXiaomi \
-    SettingsProviderOverlayXiaomiPOCO \
-    SettingsProviderOverlayXiaomiRedmi \
-    SystemUIOverlayXiaomi \
     TelephonyOverlayXiaomi \
-    WifiOverlayXiaomi \
-    WifiOverlayXiaomiPOCO \
-    WifiOverlayXiaomiRedmi
+    WifiOverlayXiaomi
 
 PRODUCT_PACKAGES += \
     NcmTetheringOverlay
